@@ -5,7 +5,6 @@ public abstract class Profesional {
     protected int salarioBase;
 
 
-
     public Profesional(String nombre, int salarioBase) {
         this.nombre = nombre;
         this.salarioBase = salarioBase;
@@ -15,7 +14,7 @@ public abstract class Profesional {
 
     }
 
-    public String getNombre() {
+    public static String getNombre() {
         return nombre;
     }
 
