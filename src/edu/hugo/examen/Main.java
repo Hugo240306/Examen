@@ -12,8 +12,6 @@ public class Main {
 
         Scanner sc = new Scanner(System.in);
 
-
-
         ArrayList<Profesional> plantillas = new ArrayList<>();
 
         Profesional Profesional = null;
@@ -27,22 +25,6 @@ public class Main {
         Profesional tecnico2 = new Tecnico("Bordalás", 1000, "Entrenador");
         Profesional tecnico3 = new Tecnico("Lucas", 500, "Médico");
         Profesional tecnico4 = new Tecnico("Hugo", 300, "Fisio");
-
-        /*plantillas.add(jugador1);
-        plantillas.add(jugador2);
-        plantillas.add(jugador3);
-        plantillas.add(jugador4);
-        plantillas.add(tecnico1);
-        plantillas.add(tecnico2);
-        plantillas.add(tecnico3);
-        plantillas.add(tecnico4);
-
-        System.out.println(Arrays.toString(plantillas.toArray()));
-
-         Meto los datos en el Arrays y lo imprimo para ver que todo está bien, me fallan
-         los jugadores ya que no me coge el nombre ni salario base.
-
-         */
 
 
         boolean bandera = true;
@@ -79,17 +61,17 @@ public class Main {
                     }
                     bandera = false;
                 case "4. VER NÍMINAS":
-                    for (Profesional p : plantillas) {
+                    for (Profesional profesional : plantillas) {
                         /*
                         Hacer un
                         try{
                         if(SalarioTotal<PRESUPUESTO_MAXIMO){
-
-
+                            System.out.println(  "Nombre: " + Profesional.getNombre() + " su salario total es " + Profesional.getSalarioBase()/* que sume aqui el plus)
+                             }else
+                             catch(PresupuestoExcedidoException e) {
+                             System.err.println(e.getMessage());
+                             }
                          */
-
-                        }
-                        System.out.println("Nombre: " + p.getNombre() + " su salario total es " + p.getSalarioBase()/* que sume aqui el plus */);
 
                     }
                     bandera = false;
