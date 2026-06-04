@@ -1,7 +1,7 @@
 package edu.hugo.examen;
 
 public class Jugador extends Profesional {
-  private Posicion posicion;
+    private Posicion posicion;
 
     public Jugador(String nombre, int salarioBase, Posicion posicion) {
         super(nombre, salarioBase);
@@ -29,3 +29,4 @@ public class Jugador extends Profesional {
 
 
 }
+
