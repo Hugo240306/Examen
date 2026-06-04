@@ -7,5 +7,4 @@ public class GestorClub {
 
     private int Presupuesto_inicial = 0;
 
-
 }
